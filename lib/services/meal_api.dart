@@ -52,6 +52,7 @@ class MealApi {
   }
 
   // 1. Get all food categories
+  // Sends an API request and converts the JSON response into Dart data.
   Future<List<Category>> getCategories() async {
     final url = Uri.parse('$baseUrl/categories.php');
 
