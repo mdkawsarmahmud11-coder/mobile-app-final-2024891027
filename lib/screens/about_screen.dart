@@ -67,10 +67,10 @@ class AboutScreen extends StatelessWidget {
             const SizedBox(height: 5),
 
             const Text(
-              'Student ID: 2024891027',
+              'STUDENT ID: 2024891027',
               style: TextStyle(
                 fontSize: 16,
-                color: Colors.grey,
+                color: Color.fromARGB(239, 128, 199, 6),
               ),
             ),
 
@@ -81,7 +81,7 @@ class AboutScreen extends StatelessWidget {
               style: TextStyle(
                 fontSize: 25,
                 fontWeight: FontWeight.bold,
-                color: Color.fromARGB(255, 140, 255, 0),
+                color: Color.fromARGB(255, 7, 199, 241),
               ),
             ),
 
@@ -95,6 +95,7 @@ class AboutScreen extends StatelessWidget {
               textAlign: TextAlign.center,
               style: TextStyle(
                 fontSize: 15,
+                fontWeight: FontWeight.bold,
                 height: 1.6,
               ),
             ),
@@ -149,8 +150,9 @@ class AboutScreen extends StatelessWidget {
               'Developed as a Flutter Final Project',
               textAlign: TextAlign.center,
               style: TextStyle(
-                fontWeight: FontWeight.w500,
+
                 fontSize: 15,
+                fontWeight: FontWeight.bold,
               ),
             ),
 
@@ -160,8 +162,9 @@ class AboutScreen extends StatelessWidget {
               'Recipe data provided by TheMealDB API',
               textAlign: TextAlign.center,
               style: TextStyle(
-                color: Colors.grey,
+                color: Color.fromARGB(255, 12, 206, 240),
                 fontSize: 13,
+                fontWeight: FontWeight.bold,
               ),
             ),
 
@@ -170,7 +173,7 @@ class AboutScreen extends StatelessWidget {
             const Text(
               '© 2026 Recipe Explorer',
               style: TextStyle(
-                color: Colors.grey,
+                color: Color.fromARGB(255, 28, 179, 234),
                 fontSize: 13,
               ),
             ),
@@ -189,7 +192,7 @@ class AboutScreen extends StatelessWidget {
         children: [
           Icon(
             icon,
-            color: const Color.fromARGB(255, 0, 255, 94),
+            color: const Color.fromARGB(255, 248, 5, 151),
             size: 22,
           ),
           const SizedBox(width: 12),
@@ -198,6 +201,7 @@ class AboutScreen extends StatelessWidget {
               title,
               style: const TextStyle(
                 fontSize: 15,
+                fontWeight: FontWeight.bold, 
               ),
             ),
           ),

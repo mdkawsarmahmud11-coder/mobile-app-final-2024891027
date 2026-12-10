@@ -18,10 +18,10 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'Recipe Explorer',
       theme: ThemeData(
-        primarySwatch: Colors.orange,
+        primarySwatch: Colors.purple,
         scaffoldBackgroundColor: Colors.white,
         appBarTheme: const AppBarTheme(
-          backgroundColor: Colors.orange,
+          backgroundColor: Colors.deepPurple,
           foregroundColor: Colors.white,
         ),
       ),
@@ -61,7 +61,7 @@ class _MainScreenState extends State<MainScreen> {
             selectedIndex = index;
           });
         },
-        selectedItemColor: Colors.orange,
+        selectedItemColor: Colors.deepPurple,
         unselectedItemColor: Colors.grey,
         backgroundColor: Colors.white,
         type: BottomNavigationBarType.fixed,
