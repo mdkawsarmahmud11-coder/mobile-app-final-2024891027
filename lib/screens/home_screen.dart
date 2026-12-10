@@ -24,6 +24,9 @@ class _HomeScreenState extends State<HomeScreen> {
   bool isRandomLoading = false;
   String errorMessage = '';
 
+  static const Color darkPurple = Color(0xFF49356F);
+  static const Color lightPurple = Color(0xFF7655A6);
+
   @override
   void initState() {
     super.initState();
@@ -107,44 +110,67 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-  title: const Text(
-    'Recipe Explorer',
-    style: TextStyle(
-      fontWeight: FontWeight.bold,
-    ),
-  ),
-  centerTitle: true,
-
-  actions: [
-    IconButton(
-      icon: const Icon(Icons.info_outline),
-      tooltip: 'About',
-      onPressed: () {
-        Navigator.push(
-          context,
-          MaterialPageRoute(
-            builder: (context) => const AboutScreen(),
+        backgroundColor: darkPurple,
+        foregroundColor: Colors.white,
+        elevation: 2,
+        title: const Text(
+          'Recipe Explorer',
+          style: TextStyle(
+            fontWeight: FontWeight.bold,
           ),
-        );
-      },
-    ),
-  ],
-),
+        ),
+        centerTitle: true,
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.info_outline),
+            tooltip: 'About',
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const AboutScreen(),
+                ),
+              );
+            },
+          ),
+        ],
+      ),
+
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-
-          // Welcome section
-          const Padding(
-            padding: EdgeInsets.all(16),
-            child: Column(
+          // Royal Purple Welcome Section
+          Container(
+            width: double.infinity,
+            margin: const EdgeInsets.all(16),
+            padding: const EdgeInsets.all(20),
+            decoration: BoxDecoration(
+              gradient: const LinearGradient(
+                colors: [
+                  darkPurple,
+                  lightPurple,
+                ],
+                begin: Alignment.topLeft,
+                end: Alignment.bottomRight,
+              ),
+              borderRadius: BorderRadius.circular(18),
+              boxShadow: [
+                BoxShadow(
+                  color: darkPurple.withValues(alpha: 0.2),
+                  blurRadius: 8,
+                  offset: const Offset(0, 4),
+                ),
+              ],
+            ),
+            child: const Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'Discover Delicious Recipes!',
+                  'Discover Delicious Recipes! 🍽️',
                   style: TextStyle(
                     fontSize: 23,
                     fontWeight: FontWeight.bold,
+                    color: Colors.white,
                   ),
                 ),
                 SizedBox(height: 8),
@@ -152,7 +178,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   'Choose your favorite food category.',
                   style: TextStyle(
                     fontSize: 15,
-                    color: Colors.grey,
+                    color: Colors.white,
                   ),
                 ),
               ],
@@ -186,7 +212,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   ),
                 ),
                 style: ElevatedButton.styleFrom(
-                  backgroundColor: Colors.orange,
+                  backgroundColor: darkPurple,
                   foregroundColor: Colors.white,
                   padding: const EdgeInsets.all(14),
                   shape: RoundedRectangleBorder(
@@ -204,7 +230,7 @@ class _HomeScreenState extends State<HomeScreen> {
             child: isLoading
                 ? const Center(
                     child: CircularProgressIndicator(
-                      color: Colors.orange,
+                      color: lightPurple,
                     ),
                   )
                 : errorMessage.isNotEmpty
@@ -216,6 +242,10 @@ class _HomeScreenState extends State<HomeScreen> {
                             const SizedBox(height: 12),
                             ElevatedButton(
                               onPressed: loadCategories,
+                              style: ElevatedButton.styleFrom(
+                                backgroundColor: darkPurple,
+                                foregroundColor: Colors.white,
+                              ),
                               child: const Text('Retry'),
                             ),
                           ],
@@ -246,7 +276,7 @@ class _HomeScreenState extends State<HomeScreen> {
                               );
                             },
                             child: Card(
-                              elevation: 3,
+                              elevation: 4,
                               shape: RoundedRectangleBorder(
                                 borderRadius: BorderRadius.circular(15),
                               ),
@@ -264,7 +294,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                           child: Icon(
                                             Icons.restaurant,
                                             size: 50,
-                                            color: Colors.orange,
+                                            color: lightPurple,
                                           ),
                                         );
                                       },
@@ -277,6 +307,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                       style: const TextStyle(
                                         fontSize: 17,
                                         fontWeight: FontWeight.bold,
+                                        color: darkPurple,
                                       ),
                                     ),
                                   ),

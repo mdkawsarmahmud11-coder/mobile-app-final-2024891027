@@ -24,7 +24,7 @@ class AboutScreen extends StatelessWidget {
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
                 border: Border.all(
-                  color: Colors.orange,
+                  color: const Color.fromARGB(255, 0, 4, 255),
                   width: 3,
                 ),
               ),
@@ -81,7 +81,7 @@ class AboutScreen extends StatelessWidget {
               style: TextStyle(
                 fontSize: 25,
                 fontWeight: FontWeight.bold,
-                color: Colors.orange,
+                color: Color.fromARGB(255, 140, 255, 0),
               ),
             ),
 
@@ -189,7 +189,7 @@ class AboutScreen extends StatelessWidget {
         children: [
           Icon(
             icon,
-            color: Colors.orange,
+            color: const Color.fromARGB(255, 0, 255, 94),
             size: 22,
           ),
           const SizedBox(width: 12),

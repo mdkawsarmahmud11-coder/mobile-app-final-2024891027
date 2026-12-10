@@ -109,7 +109,7 @@ class _FavoritesScreenState extends State<FavoritesScreen> {
       body: isLoading
           ? const Center(
               child: CircularProgressIndicator(
-                color: Colors.orange,
+                color: Color.fromARGB(255, 255, 0, 247),
               ),
             )
           : errorMessage.isNotEmpty
@@ -156,7 +156,7 @@ class _FavoritesScreenState extends State<FavoritesScreen> {
                     )
                   : RefreshIndicator(
                       onRefresh: loadFavorites,
-                      color: Colors.orange,
+                      color: const Color.fromARGB(255, 255, 0, 230),
                       child: ListView.builder(
                         padding: const EdgeInsets.all(12),
                         itemCount: favoriteMeals.length,
@@ -182,7 +182,7 @@ class _FavoritesScreenState extends State<FavoritesScreen> {
                                       height: 75,
                                       child: Icon(
                                         Icons.restaurant,
-                                        color: Colors.orange,
+                                        color: Color.fromARGB(255, 106, 0, 255),
                                       ),
                                     );
                                   },

@@ -154,7 +154,7 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
                                   child: Icon(
                                     Icons.restaurant,
                                     size: 70,
-                                    color: Colors.orange,
+                                    color: Color.fromARGB(255, 0, 208, 255),
                                   ),
                                 ),
                               );
@@ -183,7 +183,7 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
                                   children: [
                                     const Icon(
                                       Icons.category,
-                                      color: Colors.orange,
+                                      color: Color.fromARGB(255, 0, 179, 255),
                                     ),
                                     const SizedBox(width: 6),
                                     Text(meal!.category),
@@ -192,7 +192,7 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
 
                                     const Icon(
                                       Icons.public,
-                                      color: Colors.orange,
+                                      color: Color.fromARGB(255, 0, 217, 255),
                                     ),
                                     const SizedBox(width: 6),
                                     Text(meal!.area),
@@ -227,7 +227,7 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
                                         children: [
                                           const Icon(
                                             Icons.check_circle,
-                                            color: Colors.orange,
+                                            color: Color.fromARGB(255, 0, 191, 255),
                                             size: 20,
                                           ),
                                           const SizedBox(width: 10),

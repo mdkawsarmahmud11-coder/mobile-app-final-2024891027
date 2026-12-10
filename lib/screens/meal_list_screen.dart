@@ -69,7 +69,7 @@ class _MealListScreenState extends State<MealListScreen> {
       body: isLoading
           ? const Center(
               child: CircularProgressIndicator(
-                color: Colors.orange,
+                color: Color.fromARGB(255, 25, 0, 255),
               ),
             )
           : errorMessage.isNotEmpty
@@ -119,7 +119,7 @@ class _MealListScreenState extends State<MealListScreen> {
                                     height: 85,
                                     child: Icon(
                                       Icons.restaurant,
-                                      color: Colors.orange,
+                                      color: Color.fromARGB(255, 0, 255, 8),
                                       size: 35,
                                     ),
                                   );
@@ -139,7 +139,7 @@ class _MealListScreenState extends State<MealListScreen> {
 
                             trailing: const Icon(
                               Icons.arrow_forward_ios,
-                              color: Colors.orange,
+                              color: Color.fromARGB(255, 4, 0, 255),
                             ),
 
                             
