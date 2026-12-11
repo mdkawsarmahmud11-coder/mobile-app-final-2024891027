@@ -111,7 +111,7 @@ class _HomeScreenState extends State<HomeScreen> {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: darkPurple,
-        foregroundColor: Colors.white,
+        foregroundColor: const Color.fromARGB(255, 168, 219, 236),
         elevation: 2,
         title: const Text(
           'Recipe Explorer',
@@ -166,11 +166,11 @@ class _HomeScreenState extends State<HomeScreen> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'Discover Delicious Recipes! 🍽️',
+                  'Discover Delicious Recipes!',
                   style: TextStyle(
                     fontSize: 23,
                     fontWeight: FontWeight.bold,
-                    color: Colors.white,
+                    color: Color.fromARGB(255, 3, 127, 244),
                   ),
                 ),
                 SizedBox(height: 8),
@@ -178,7 +178,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   'Choose your favorite food category.',
                   style: TextStyle(
                     fontSize: 15,
-                    color: Colors.white,
+                    color: Color.fromRGBO(6, 160, 243, 1),
                   ),
                 ),
               ],
@@ -197,7 +197,7 @@ class _HomeScreenState extends State<HomeScreen> {
                         width: 20,
                         height: 20,
                         child: CircularProgressIndicator(
-                          color: Colors.white,
+                          color: Color.fromARGB(255, 94, 177, 213),
                           strokeWidth: 2,
                         ),
                       )
@@ -213,7 +213,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 ),
                 style: ElevatedButton.styleFrom(
                   backgroundColor: darkPurple,
-                  foregroundColor: Colors.white,
+                  foregroundColor: const Color.fromARGB(255, 137, 221, 230),
                   padding: const EdgeInsets.all(14),
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(12),
@@ -244,7 +244,7 @@ class _HomeScreenState extends State<HomeScreen> {
                               onPressed: loadCategories,
                               style: ElevatedButton.styleFrom(
                                 backgroundColor: darkPurple,
-                                foregroundColor: Colors.white,
+                                foregroundColor: const Color.fromARGB(255, 135, 188, 235),
                               ),
                               child: const Text('Retry'),
                             ),
@@ -256,8 +256,8 @@ class _HomeScreenState extends State<HomeScreen> {
                         itemCount: categories.length,
                         gridDelegate:
                             const SliverGridDelegateWithFixedCrossAxisCount(
-                          crossAxisCount: 2,
-                          crossAxisSpacing: 12,
+                          crossAxisCount: 3,
+                          crossAxisSpacing: 10,
                           mainAxisSpacing: 12,
                           childAspectRatio: 0.90,
                         ),
@@ -294,7 +294,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                           child: Icon(
                                             Icons.restaurant,
                                             size: 50,
-                                            color: lightPurple,
+                                            color: Color.fromARGB(255, 215, 29, 104),
                                           ),
                                         );
                                       },
@@ -307,7 +307,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                       style: const TextStyle(
                                         fontSize: 17,
                                         fontWeight: FontWeight.bold,
-                                        color: darkPurple,
+                                        color: Color.fromARGB(255, 230, 8, 41),
                                       ),
                                     ),
                                   ),

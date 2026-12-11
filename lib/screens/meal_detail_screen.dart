@@ -82,8 +82,8 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
       SnackBar(
         content: Text(
           isFavorite
-              ? 'Added to Favorites!'
-              : 'Removed from Favorites!',
+              ? ' You Added to Favorites!'
+              : 'Removed Item from Favorites!',
         ),
         duration: const Duration(seconds: 2),
       ),
@@ -102,7 +102,7 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
               onPressed: toggleFavorite,
               icon: Icon(
                 isFavorite ? Icons.favorite : Icons.favorite_border,
-                color: isFavorite ? Colors.red : Colors.white,
+                color: isFavorite ? const Color.fromARGB(255, 249, 3, 44) : Colors.white,
                 size: 27,
               ),
               tooltip: isFavorite
@@ -115,7 +115,7 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
       body: isLoading
           ? const Center(
               child: CircularProgressIndicator(
-                color: Colors.orange,
+                color: Color.fromARGB(255, 71, 82, 88),
               ),
             )
           : errorMessage.isNotEmpty

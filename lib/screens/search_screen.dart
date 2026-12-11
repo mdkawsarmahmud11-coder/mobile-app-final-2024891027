@@ -103,7 +103,7 @@ class _SearchScreenState extends State<SearchScreen> {
                 searchMeals();
               },
               decoration: InputDecoration(
-                hintText: 'Search for a recipe...',
+                hintText: 'SEARCH DELICOUS RECIPE',
                 prefixIcon: const Icon(Icons.search),
                 suffixIcon: IconButton(
                   icon: const Icon(Icons.clear),
@@ -115,7 +115,7 @@ class _SearchScreenState extends State<SearchScreen> {
                 focusedBorder: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(12),
                   borderSide: const BorderSide(
-                    color: Colors.orange,
+                    color: Color.fromARGB(255, 77, 160, 233),
                     width: 2,
                   ),
                 ),
@@ -131,7 +131,7 @@ class _SearchScreenState extends State<SearchScreen> {
               child: ElevatedButton(
                 onPressed: isLoading ? null : searchMeals,
                 style: ElevatedButton.styleFrom(
-                  backgroundColor: Colors.orange,
+                  backgroundColor: const Color.fromARGB(255, 24, 199, 234),
                   foregroundColor: Colors.white,
                   padding: const EdgeInsets.all(14),
                 ),
@@ -150,7 +150,7 @@ class _SearchScreenState extends State<SearchScreen> {
             child: isLoading
                 ? const Center(
                     child: CircularProgressIndicator(
-                      color: Colors.orange,
+                      color: Color.fromARGB(255, 8, 0, 255),
                     ),
                   )
                 : errorMessage.isNotEmpty
@@ -163,7 +163,7 @@ class _SearchScreenState extends State<SearchScreen> {
                               const Icon(
                                 Icons.wifi_off,
                                 size: 45,
-                                color: Colors.orange,
+                                color: Color.fromARGB(255, 7, 162, 239),
                               ),
                               const SizedBox(height: 12),
                               Text(
@@ -185,7 +185,7 @@ class _SearchScreenState extends State<SearchScreen> {
                               'Search for your favorite recipes!',
                               style: TextStyle(
                                 fontSize: 16,
-                                color: Colors.grey,
+                                color: Color.fromARGB(255, 12, 60, 234),
                               ),
                             ),
                           )
@@ -200,7 +200,7 @@ class _SearchScreenState extends State<SearchScreen> {
                                       Icon(
                                         Icons.search_off,
                                         size: 50,
-                                        color: Colors.orange,
+                                        color: Color.fromARGB(255, 22, 190, 215),
                                       ),
                                       SizedBox(height: 12),
                                       Text(
@@ -247,7 +247,7 @@ class _SearchScreenState extends State<SearchScreen> {
                                               height: 75,
                                               child: Icon(
                                                 Icons.restaurant,
-                                                color: Colors.orange,
+                                                color: Color.fromARGB(255, 35, 238, 62),
                                               ),
                                             );
                                           },
@@ -260,11 +260,11 @@ class _SearchScreenState extends State<SearchScreen> {
                                         ),
                                       ),
                                       subtitle: const Text(
-                                        'Tap to view recipe',
+                                        'TAP TO VIEW DETAILS',
                                       ),
                                       trailing: const Icon(
                                         Icons.arrow_forward_ios,
-                                        color: Colors.orange,
+                                        color: Color.fromARGB(255, 0, 187, 255),
                                       ),
                                       onTap: () {
                                         Navigator.push(

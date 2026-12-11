@@ -21,8 +21,8 @@ class MyApp extends StatelessWidget {
         primarySwatch: Colors.purple,
         scaffoldBackgroundColor: Colors.white,
         appBarTheme: const AppBarTheme(
-          backgroundColor: Colors.deepPurple,
-          foregroundColor: Colors.white,
+          backgroundColor: Color.fromARGB(255, 55, 26, 221),
+          foregroundColor: Color.fromARGB(255, 255, 255, 255),
         ),
       ),
       home: const MainScreen(),
@@ -61,9 +61,9 @@ class _MainScreenState extends State<MainScreen> {
             selectedIndex = index;
           });
         },
-        selectedItemColor: Colors.deepPurple,
-        unselectedItemColor: Colors.grey,
-        backgroundColor: const Color.fromARGB(222, 97, 35, 105),
+        selectedItemColor: const Color.fromARGB(255, 41, 14, 218),
+        unselectedItemColor: const Color.fromRGBO(238, 230, 247, 1),
+        backgroundColor: const Color.fromARGB(222, 227, 97, 245),
         type: BottomNavigationBarType.fixed,
         items: const [
           BottomNavigationBarItem(
