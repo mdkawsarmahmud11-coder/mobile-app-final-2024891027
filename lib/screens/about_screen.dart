@@ -24,7 +24,7 @@ class AboutScreen extends StatelessWidget {
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
                 border: Border.all(
-                  color: const Color.fromARGB(255, 0, 4, 255),
+                  color: const Color.fromARGB(255, 8, 11, 167),
                   width: 3,
                 ),
               ),

@@ -109,7 +109,7 @@ class _FavoritesScreenState extends State<FavoritesScreen> {
       body: isLoading
           ? const Center(
               child: CircularProgressIndicator(
-                color: Color.fromARGB(255, 255, 0, 247),
+                color: Color.fromARGB(255, 211, 14, 204),
               ),
             )
           : errorMessage.isNotEmpty

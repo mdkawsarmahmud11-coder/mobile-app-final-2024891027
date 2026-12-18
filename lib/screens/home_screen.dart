@@ -256,7 +256,7 @@ class _HomeScreenState extends State<HomeScreen> {
                         itemCount: categories.length,
                         gridDelegate:
                             const SliverGridDelegateWithFixedCrossAxisCount(
-                          crossAxisCount: 3,
+                          crossAxisCount: 4,
                           crossAxisSpacing: 10,
                           mainAxisSpacing: 12,
                           childAspectRatio: 0.90,
@@ -307,7 +307,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                       style: const TextStyle(
                                         fontSize: 17,
                                         fontWeight: FontWeight.bold,
-                                        color: Color.fromARGB(255, 230, 8, 41),
+                                        color: Color.from(alpha: 1, red: 0.039, green: 0.039, blue: 0.039),
                                       ),
                                     ),
                                   ),

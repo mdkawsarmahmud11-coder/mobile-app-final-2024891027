@@ -19,7 +19,7 @@ class MyApp extends StatelessWidget {
       title: 'RECIEPE EXPLORER',
       theme: ThemeData(
         primarySwatch: Colors.purple,
-        scaffoldBackgroundColor: Colors.white,
+       scaffoldBackgroundColor: Colors.white,
         appBarTheme: const AppBarTheme(
           backgroundColor: Color.fromARGB(255, 55, 26, 221),
           foregroundColor: Color.fromARGB(255, 255, 255, 255),
